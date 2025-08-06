@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memories</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 class="title">Memories</h1>
+  <div class="subtitle"><span id="typewriter"></span></div>
+
+  <!-- Stickers (JPG format) -->
+  <img src="stickers/sister1.jpg" class="sticker left-top" />
+  <img src="stickers/sister2.jpg" class="sticker left-bottom" />
+  <img src="stickers/sister3.jpg" class="sticker right-top" />
+  <img src="stickers/sister4.jpg" class="sticker right-bottom" />
+  <img src="stickers/IMG-20250806-WA0024.jpg" class="sticker extra1" />
+  <img src="stickers/IMG-20250806-WA0025.jpg" class="sticker extra2" />
+  <img src="stickers/IMG-20250806-WA0026.jpg" class="sticker extra3" />
+  <img src="stickers/IMG-20250806-WA0027.jpg" class="sticker extra4" />
+
+  <!-- Photo spinner -->
+  <div class="container">
+    <div class="carousel" id="carousel"></div>
+  </div>
+
+  <!-- Buttons -->
+  <div class="buttons">
+    <button onclick="rotate()">➡️ Rotate Right</button>
+    <input type="file" id="uploadInput" accept="image/*">
+  </div>
+
+  <!-- Falling hearts -->
+  <canvas id="hearts-bg"></canvas>
+
+  <!-- Feedback popup -->
+  <div class="modal" id="feedbackModal">
+    <div class="modal-content">
+      <h2>Crazy Mazzy wants feedback 💬</h2>
+      <textarea id="feedbackText" placeholder="Say something nice!"></textarea><br>
+      <button onclick="submitFeedback()">Submit Feedback</button>
+      <button onclick="tryCloseModal()">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
